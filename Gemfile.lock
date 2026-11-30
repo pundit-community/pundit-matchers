@@ -74,7 +74,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    yard (0.9.45)
+    yard (0.9.46)
 
 PLATFORMS
   ruby
@@ -89,7 +89,7 @@ DEPENDENCIES
   rubocop-rake (~> 0.7.1)
   rubocop-rspec (~> 3.10)
   simplecov (~> 0.22.0)
-  yard (~> 0.9.45)
+  yard (~> 0.9.46)
 
 BUNDLED WITH
    2.6.9
