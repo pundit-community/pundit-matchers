@@ -13,4 +13,4 @@ gem 'rubocop-performance', '~> 1.27', require: false
 gem 'rubocop-rake', '~> 0.7.1', require: false
 gem 'rubocop-rspec', '~> 3.11', require: false
 gem 'simplecov', '~> 0.22.0', require: false
-gem 'yard', '~> 0.9.46', require: false
+gem 'yard', '~> 0.9.47', require: false
